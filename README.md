@@ -81,12 +81,4 @@ curl -X POST http://localhost:8080/api/v1/admin/policies \
   -d "{\"policyKey\":\"premium\",\"replenishRate\":20,\"burstCapacity\":40,\"requestedTokens\":1,\"enabled\":true,\"description\":\"Premium profile\"}"
 ```
 
-## Extra Assets
-- Architecture details: `docs/ARCHITECTURE.md`
-- Estimated load test report: `LOAD_TEST_REPORT_ESTIMATED.md`
-- Quick limiter smoke test: `scripts/smoke-test.ps1`
 
-## Resume Highlights
-- Designed and implemented a distributed, concurrency-safe limiter using Redis Lua scripting.
-- Built secure multi-role backend APIs with policy persistence and admin management.
-- Containerized the system and documented operational workflows for production-style deployment.
